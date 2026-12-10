@@ -10,9 +10,9 @@ This repository contains the analysis code for a causal Bayesian network study o
 
 | Notebook | Description |
 | :--- | :--- |
-| `split_and_imputation_10_folds.html` | Stratified 10-fold split (Python) and multiple imputation with random forests (R `mice`), 15 imputed datasets per fold. |
-| `dag_causal_baseline_10_folds.html` | Structure learning (tabu search, BIC, structural constraints), bootstrap model averaging, 10-fold evaluation, consensus DAG, and interventional odds ratios with bootstrap CIs and BY-adjusted p-values (R `bnlearn`). |
-| `baseline_10_folds.html` | Logistic regression and SVM baselines tuned with Optuna on the same folds and imputations (Python). |
+| `split_and_imputation.html` | Stratified 10-fold split (Python) and multiple imputation with random forests (R `mice`), 15 imputed datasets per fold. |
+| `causal_BN.html` | Structure learning (tabu search, BIC, structural constraints), bootstrap model averaging, 10-fold evaluation, consensus DAG, and interventional odds ratios with bootstrap CIs and BY-adjusted p-values (R `bnlearn`). |
+| `baselines.html` | Logistic regression and SVM baselines tuned with Optuna on the same folds and imputations (Python). |
 
 ## Data
 
