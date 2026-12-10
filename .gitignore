@@ -1,0 +1,19 @@
+# Registry data: never commit
+*.csv
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.Rdata
+data/
+datasets/
+
+# R / Python / notebook temporaries
+.Rhistory
+.Rproj.user/
+.ipynb_checkpoints/
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
